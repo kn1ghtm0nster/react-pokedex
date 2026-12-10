@@ -1,0 +1,15 @@
+.Pokedex {
+  width: 100%;
+  max-width: 75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.Pokedex > h1 {
+  flex-basis: 100%;
+  margin: 0 0 1rem;
+  text-align: center;
+}
