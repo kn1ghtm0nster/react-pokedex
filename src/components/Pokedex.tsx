@@ -10,22 +10,27 @@ interface PokedexProps {
 }
 
 export default function Pokedex({ pokemon, exp, isWinner }: PokedexProps) {
+  let title;
+  if (isWinner) {
+    title = <h1 className="Pokedex-winner">Winning Hand</h1>;
+  } else {
+    title = <h1 className="Pokedex-loser">Losing Hand</h1>;
+  }
   return (
-    <>
-      <h1>Pokedex!</h1>
-      <p>Total Experience: {exp}</p>
-      <p>{isWinner ? 'WINNER!' : 'LOSER!'}</p>
-      <div className="Pokedex">
-        {pokemon.map((p) => (
-          <Pokecard
-            key={p.id}
-            id={p.id}
-            name={p.name}
-            type={p.type}
-            base_experience={p.base_experience}
-          />
-        ))}
+    <div className="Pokedex">
+      <div className="Pokedex-header">
+        {title}
+        <h4>Total Experience: {exp}</h4>
       </div>
-    </>
+      {pokemon.map((p) => (
+        <Pokecard
+          key={p.id}
+          id={p.id}
+          name={p.name}
+          type={p.type}
+          base_experience={p.base_experience}
+        />
+      ))}
+    </div>
   );
 }

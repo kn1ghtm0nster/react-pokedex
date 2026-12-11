@@ -8,8 +8,20 @@
   gap: 1.5rem;
 }
 
-.Pokedex > h1 {
+.Pokedex-header {
   flex-basis: 100%;
-  margin: 0 0 1rem;
   text-align: center;
+}
+
+.Pokedex-header > h1,
+.Pokedex-header > h4 {
+  margin: 0;
+}
+
+.Pokedex-winner {
+  color: #4caf50;
+}
+
+.Pokedex-loser {
+  color: #e91e63;
 }
