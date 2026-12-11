@@ -1,11 +1,13 @@
 import './App.css';
 
-import Pokedex from './components/Pokedex';
+// import Pokedex from './components/Pokedex';
+import Pokegame from './components/Pokegame';
 
 function App() {
   return (
     <main className="App">
-      <Pokedex />
+      {/* <Pokedex /> */}
+      <Pokegame />
     </main>
   );
 }
