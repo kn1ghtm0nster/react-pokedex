@@ -1,3 +1,8 @@
+body {
+  background-color: #eceff1;
+  color: #4d4d4d;
+}
+
 .App {
   min-height: 100vh;
   display: flex;

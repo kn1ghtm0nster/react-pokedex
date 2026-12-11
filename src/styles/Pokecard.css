@@ -1,9 +1,10 @@
 .Pokecard {
   width: 12rem;
   padding: 1rem;
-  border: 2px solid mediumseagreen;
   border-radius: 0.75rem;
   text-align: center;
+  box-shadow: 7px 10px 12px -5px rgba(0, 0, 0, 0.56);
+  background-color: white;
 }
 
 .Pokecard h1 {
@@ -14,4 +15,11 @@
 .Pokecard img {
   display: block;
   margin: 0 auto;
+}
+
+.Pokecard-title {
+}
+
+.Pokecard-data {
+  font-size: 80%;
 }
